@@ -13,3 +13,6 @@ There are 5 small commands, with wich you can operate the mod:
 > the most important command here. When you send it in the chat, you will be immediately disconnected from the server you are on. After the time period you wrote as "timeStartPeriod", you will be automatically connected back to the server.
 * **&rc {Seconds}**
 > if you don't want to create a Point and just need to reconnect once, you should use this command. It works just like &tp, but doesn't require a Point, simply set a time in seconds.
+## ModMenu
+You can redact existing Points and Delta parameter via ModMenu integration!
+* https://modrinth.com/mod/modmenu
